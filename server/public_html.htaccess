@@ -1,0 +1,32 @@
+# afifzuhdi.com - root hardening (added 2026-12-04 by Alice, for Ruebe)
+# There was NO .htaccess here before 2026-12-04: deleting this file is a full undo.
+#
+# It also covers every subdomain folder inside public_html (myday/, library/,
+# 7ujuhcherita/ ...). Their own .htaccess is read after this one, so a header
+# they set themselves wins (library sends its own HSTS, nosniff and frame rule).
+# "Header set" (not "always") for the headers library also sets, so its own
+# values replace these instead of being sent twice.
+#
+# HSTS starts at 300 s on purpose (browsers remember it). After a week with no
+# problems raise it to max-age=31536000. Add includeSubDomains only once every
+# subdomain answers on valid HTTPS.
+
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header always set Strict-Transport-Security "max-age=300"
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Never serve dotfiles (.env, .git/, .svn/ ...) or leftover dumps and backups.
+# /.well-known/ stays reachable: SSL certificate renewal uses it.
+<IfModule mod_alias.c>
+    RedirectMatch 404 "/\.(?!well-known/)"
+    RedirectMatch 404 "\.(sql|SQL|gz|bak|BAK|old|orig|swp|log|env)$"
+    # IDE project folders (library/ shipped NetBeans' nbproject/, which shows a
+    # local Windows path) and library's unused test page see.php.
+    RedirectMatch 404 "/nbproject(/|$)"
+    RedirectMatch 404 "^/see\.php$"
+</IfModule>
