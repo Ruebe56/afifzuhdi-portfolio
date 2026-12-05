@@ -41,7 +41,9 @@
   h1 { font: 700 clamp(48px, 7vw, 96px)/.94 "Bricolage Grotesque Variable", sans-serif; letter-spacing: -0.05em; margin: 24px 0 22px; }
   /* Hero line (2026-12-05) is longer than the old one: at 96px it ran to 6 lines and stood taller than the photo
      (his catch), and the Malay "menggerakkan" was wider than the column. Smaller in both languages. */
-  .hero h1 { font-size: clamp(44px, 5.6vw, 80px); }
+  .hero h1 { font-size: clamp(44px, 5.4vw, 70px); }
+  /* the Malay line is ~25% longer: at 80px on a wide screen it ran to 6 lines (his catch, 2026-12-05) */
+  html[lang="ms"] .hero h1 { font-size: clamp(40px, 4.4vw, 64px); }
   h1 em { font-style: normal; background: linear-gradient(100deg, var(--gold) 10%, #ffe3a6 45%, var(--teal) 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .lead { color: var(--muted); font-size: 19px; max-width: 30em; }
   .lead strong { color: var(--ink); font-weight: 600; }
