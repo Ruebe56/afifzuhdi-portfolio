@@ -169,7 +169,7 @@
   .edu { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; }
   h4 { font: 500 12px "IBM Plex Mono", monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); margin-bottom: 14px; }
-  .langs { margin-top: 16px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .langs { margin-top: 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
   .lang b { display: block; font: 600 18px "Bricolage Grotesque Variable", sans-serif; }
   .lang span { font-size: 13px; color: var(--dim); }
   .chips span b.n { font: 500 11px "IBM Plex Mono", monospace; color: var(--gold); margin-left: 6px; }
@@ -195,7 +195,7 @@
 
   @media (max-width: 1000px) {
     .work { grid-template-columns: 1fr 1fr; }
-    .langs { grid-template-columns: repeat(3, 1fr); }
+    .langs { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 920px) {
     .hero { grid-template-columns: 1fr; min-height: 0; }
