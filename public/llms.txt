@@ -1,12 +1,12 @@
 # Afif Zuhdi
 
-> Back-end and full-stack developer based in Alor Setar, Kedah, Malaysia. 3 years of freelance experience building websites, web apps, business systems and AI automation. Co-founder of Iqbal Media Enterprise.
+> Back-end and full-stack developer based in Alor Setar, Kedah, Malaysia. 3 years of freelance experience building websites, web apps, business systems and AI automation. Full-stack developer at Iqbal Media Enterprise.
 
 ## About
 - Name: Afif Zuhdi (full name: Afif Zuhdi bin Suhardi)
 - Location: Alor Setar, Kedah, Malaysia. Works with clients in Kedah and across Malaysia.
 - Roles: Back-End Developer, Full-Stack Developer
-- Company: Co-founder and developer at Iqbal Media Enterprise (https://iqbalmedia.net/): a startup media company focused on websites, systems, media and photography
+- Company: Full-stack developer at Iqbal Media Enterprise (https://iqbalmedia.net/): a startup media company focused on websites, systems, media and photography
 - Education: Diploma in Computer Systems & Networking, Kolej Poly-Tech MARA (KPTM) Alor Setar, 2023. Bachelor of Computer Science (Hons) in Networking, Universiti Teknologi MARA (UiTM), expected 2027.
 - Languages: English and Malay (fluent), Japanese and Mandarin (beginner)
 
@@ -17,7 +17,7 @@
 - Network engineering: network setup and troubleshooting, VoIP, servers and hosting
 
 ## Experience
-- Co-founder & Developer, Iqbal Media Enterprise (2026 to present)
+- Full-Stack Developer, Iqbal Media Enterprise (2026 to present)
 - Freelance back-end developer (2023 to present)
 - Intern, Network & Technical Department, Wisma Darul Aman, Kedah (July to October 2023)
 

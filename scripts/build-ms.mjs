@@ -34,7 +34,7 @@ translate(root);
 // 2) head + attributes
 const head = {
   title: 'Afif Zuhdi | Pembangun Back-End & Full-Stack · Kedah, Malaysia',
-  description: 'Afif Zuhdi ialah pembangun back-end dan full-stack di Alor Setar, Kedah, dengan 3 tahun pengalaman freelance membina laman web, aplikasi web, sistem perniagaan dan automasi AI. Pengasas bersama Iqbal Media Enterprise.',
+  description: 'Afif Zuhdi ialah pembangun back-end dan full-stack di Alor Setar, Kedah, dengan 3 tahun pengalaman freelance membina laman web, aplikasi web, sistem perniagaan dan automasi AI. Turut membina laman web dan sistem di Iqbal Media Enterprise.',
   social: 'Pembangun back-end dan full-stack di Kedah, Malaysia. Laman web, aplikasi web, sistem perniagaan dan automasi AI.',
 };
 root.querySelector('html').setAttribute('lang', 'ms');
